@@ -1,0 +1,14 @@
+contract_version: "1.0"
+from: kupo
+to: locke
+edge_origin: roster
+performatives_allowed:
+  - INFORM
+  - ESCALATE
+  - REFUSE
+  - ACKNOWLEDGE
+notes: >
+  Kupo may send INFORM/ESCALATE/REFUSE/ACKNOWLEDGE to Locke (e.g., to surface a
+  discovery made during Phase U gather that Locke should know about, or to escalate
+  a gather failure back). PROPOSE is NOT allowed on this edge — Locke is read-only
+  and cannot apply or commit patches.

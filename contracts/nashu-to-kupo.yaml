@@ -1,5 +1,5 @@
 contract_version: "1.0"
-from: vigil
+from: nashu
 to: kupo
 edge_origin: roster
 performatives_allowed:
@@ -8,7 +8,7 @@ artifacts:
   - kind: root-cause-report
     schema_ref: null
 notes: >
-  VIGIL delegates a mechanical remediation (e.g., apply a known-good fix for a
+  Nashu delegates a mechanical remediation (e.g., apply a known-good fix for a
   diagnosed regression) to Kupo. The root-cause-report artefact identifies the
   edit site and the expected verifier. Kupo patches the sandbox and returns a
   verified PROPOSE.

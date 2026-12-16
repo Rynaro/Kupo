@@ -1,6 +1,6 @@
 contract_version: "1.0"
 from: kupo
-to: vigil
+to: ignis
 edge_origin: roster
 performatives_allowed:
   - PROPOSE
@@ -13,6 +13,6 @@ artifacts:
   - kind: edit-proposal
     schema_ref: schemas/kupo-edit-proposal.v1.json
 notes: >
-  Kupo returns a verified edit-proposal (PROPOSE) or a REFUSE/ESCALATE to
-  VIGIL after completing the KUPO cycle on a delegated remediation task.
-  VIGIL applies the patch and closes the forensic loop.
+  Kupo returns a verified edit-proposal (PROPOSE) or a REFUSE/ESCALATE to Ignis
+  after completing the KUPO cycle on a delegated mechanical consequence task.
+  Ignis applies the patch and records the decision outcome.

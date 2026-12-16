@@ -1,5 +1,5 @@
 contract_version: "1.0"
-from: forge
+from: ignis
 to: kupo
 edge_origin: roster
 performatives_allowed:
@@ -8,7 +8,7 @@ artifacts:
   - kind: decision-record
     schema_ref: null
 notes: >
-  FORGE delegates a mechanical consequence of a deliberation decision to Kupo.
+  Ignis delegates a mechanical consequence of a deliberation decision to Kupo.
   The decision-record artefact specifies the concrete config or code change and
   its verifier. Kupo executes the KUPO cycle and returns a verified PROPOSE or
   REFUSE/ESCALATE without re-deliberating the decision.

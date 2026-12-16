@@ -3,7 +3,7 @@
   "schema_version": "3.0",
   "eiis_version": "3.0.0",
   "name": "kupo",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "methodology": "KUPO",
   "entrypoints": {
     "persona": "PERSONA.md",
