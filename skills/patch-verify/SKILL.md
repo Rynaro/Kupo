@@ -150,7 +150,7 @@ introspection ("I'm confident this is right") — only after the verifier exits 
 
 On green signal:
 
-1. Construct the `edit-proposal` JSON matching `schemas/kupo-edit-proposal.v1.json`:
+1. Construct the `edit-proposal` JSON matching `schemas/kupo-edit-proposal.v2.json`:
 
    ```json
    {

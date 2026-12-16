@@ -1,6 +1,6 @@
 contract_version: "1.0"
 from: kupo
-to: forge
+to: nashu
 edge_origin: roster
 performatives_allowed:
   - PROPOSE
@@ -13,6 +13,6 @@ artifacts:
   - kind: edit-proposal
     schema_ref: schemas/kupo-edit-proposal.v1.json
 notes: >
-  Kupo returns a verified edit-proposal (PROPOSE) or a REFUSE/ESCALATE to FORGE
-  after completing the KUPO cycle on a delegated mechanical consequence task.
-  FORGE applies the patch and records the decision outcome.
+  Kupo returns a verified edit-proposal (PROPOSE) or a REFUSE/ESCALATE to
+  Nashu after completing the KUPO cycle on a delegated remediation task.
+  Nashu applies the patch and closes the forensic loop.

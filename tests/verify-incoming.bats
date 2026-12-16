@@ -52,8 +52,8 @@ teardown() {
 }
 
 @test "skills/verify-incoming/SKILL.md contains inbound-edge table with 6 rows" {
-  # All 6 senders must be listed: spectra, vigil, forge, apivr, atlas, human
-  for sender in spectra vigil forge apivr atlas human; do
+  # All 6 senders must be listed: spectra, nashu, ignis, apivr, locke, human
+  for sender in spectra nashu ignis apivr locke human; do
     run grep -qi "$sender" "${REPO_ROOT}/skills/verify-incoming/SKILL.md"
     [ "$status" -eq 0 ]
   done

@@ -61,7 +61,7 @@ Kupo/
 │   ├── patch-verify.md      # Phase P+O patch-and-verify loop
 │   └── esl-hop.md           # ESL lifecycle hop — Kupo as CHECKER (opt-in)
 ├── schemas/
-│   ├── kupo-edit-proposal.v1.json   # Edit proposal output schema
+│   ├── kupo-edit-proposal.v2.json   # Edit proposal output schema
 │   ├── ecl-envelope.v1.json         # Vendored ECL envelope schema (v1, retained — §7.3 back-compat window)
 │   ├── ecl-envelope.v2.json         # Vendored ECL envelope schema (v2 — outbound PROPOSE validates against this)
 │   ├── ecl-base-profile.v1.json     # Vendored ECL base profile

@@ -7,6 +7,10 @@ Versioning: [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.5.0] — 2026-12-16 — Member names
+
+Use Locke, Orran, Ignis and Nashu for compatible handoffs. Accept existing member IDs on the same edges.
+
 ## [1.4.0] — 2026-08-18 — Self-contained EIIS v3 package
 
 ### Changed

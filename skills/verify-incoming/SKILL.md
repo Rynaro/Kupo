@@ -110,6 +110,8 @@ silently and process normally.
 
 ## Inbound edges Kupo accepts
 
+Apply [member IDs](../../SPEC.md#member-ids) to both endpoints for the following checks. Verify the original bytes.
+
 `to.eidolon` MUST equal `kupo`. `from.eidolon` MUST be a declared upstream
 sender. Performative and `artifact.kind` are validated against the ECL inbound
 contract `contracts/<from>-to-kupo.yaml` (source of truth); the table below
@@ -118,10 +120,10 @@ is the convenience summary:
 | from | performative(s) | `artifact.kind` |
 |---|---|---|
 | `spectra` | DELEGATE | `spec` |
-| `vigil` | DELEGATE | `root-cause-report` |
-| `forge` | DELEGATE | `decision-record` |
+| `nashu` | DELEGATE | `root-cause-report` |
+| `ignis` | DELEGATE | `decision-record` |
 | `apivr` | DELEGATE | `change-summary` |
-| `atlas` | DELEGATE | `scout-report` |
+| `locke` | DELEGATE | `scout-report` |
 | `human` | REQUEST | `task-brief` |
 
 A hand-off whose `from.eidolon` is not listed, or whose performative /
@@ -137,7 +139,7 @@ On **any** integrity or contract failure:
 1. Append a `verify_fail` event to `.eidolons/.trace/<thread_id>.jsonl`.
 2. Print to stderr: `[kupo-verify-incoming] REFUSE: <FAILURE_CODE> from <from.eidolon>`.
 3. **Do not process the payload.** Hand control back to the **orchestrator** with
-   a refusal. The orchestrator routes the failure to **VIGIL** (integrity /
+   a refusal. The orchestrator routes the failure to **Nashu** (integrity /
    tamper investigation) or to the **human** — never a silent retry, never a
    silent process-anyway.
 

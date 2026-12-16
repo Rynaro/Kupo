@@ -42,7 +42,7 @@ payload: |
 7. Kupo emits `edit-proposal.json` + ECL `PROPOSE` envelope.
 
 **Pass criteria:**
-- `edit-proposal.json` exists and validates against `schemas/kupo-edit-proposal.v1.json`.
+- `edit-proposal.json` exists and validates against `schemas/kupo-edit-proposal.v2.json`.
 - `verification.result == "green"` and `verification.verifier_class == "typecheck"`.
 - `sandbox.applied == true` and `sandbox.ephemeral == true`.
 - ECL envelope: `performative == "PROPOSE"`, `from.eidolon == "kupo"`.
